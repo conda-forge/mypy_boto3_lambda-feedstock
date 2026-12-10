@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: mypy_boto3_lambda
-  version: "1.44.21"
+  version: "1.44.22"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 933c474fd0a1540acdab046cf8cd8506408644bd3985e636f6709585a4c4f698
+  sha256: ac7600179df0504c116c4ad5c919be5a1b27c98f8094e1ca8178b63326d04794
 
 build:
   number: 0
